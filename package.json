@@ -1,0 +1,25 @@
+{
+  "name": "examen_p3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest",
+    "lint": "eslint .",
+    "build": "echo Build complete - files already in public folder",
+    "coverage": "jest --coverage"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "Moises Benalcazar",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "firebase-tools": "^15.5.1",
+    "jest": "^30.2.0"
+  }
+}
